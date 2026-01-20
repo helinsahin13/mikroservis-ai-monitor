@@ -1,0 +1,12 @@
+{
+  "name": "nodejs-microservice",
+  "version": "1.0.0",
+  "main": "index.js",
+  "dependencies": {
+    "express": "^4.22.1",
+    "prom-client": "^14.2.0"
+  },
+  "scripts": {
+    "start": "node index.js"
+  }
+}

@@ -1,0 +1,9 @@
+docker-compose up -d
+
+cd app
+node index.js
+
+cd ai-detector
+python ai_detector.py
+
+python stress_test.py
